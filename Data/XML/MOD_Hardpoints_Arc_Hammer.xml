@@ -1,0 +1,231 @@
+<?xml version="1.0" ?>
+<HardPoints>
+    <HardPoint Name="HP_ARC_HAMMER_PROTON_TORPEDO">
+        <Type> HARD_POINT_WEAPON_TORPEDO </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_WEAPON_TORPEDOES</Tooltip_Text>
+        <Health>250.0</Health>
+			
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Torpedo_Death</Death_Explosion_SFXEvent>
+            
+        <Attachment_Bone>HP_F_ConM00_Bone</Attachment_Bone>
+        <Collision_Mesh>HP_F_ConM00_COLL</Collision_Mesh>
+        <Damage_Decal>HP_F_ConM00_BLAST</Damage_Decal>
+        <Damage_Particles>HP_F_ConM00_EMITDAMAGE</Damage_Particles>
+            
+        <Fire_Bone_A>FP_F_ConM00_00</Fire_Bone_A>
+        <Fire_Bone_B>FP_F_ConM00_00</Fire_Bone_B>
+        <Fire_Cone_Width>130.0</Fire_Cone_Width>
+        <Fire_Cone_Height>130.0</Fire_Cone_Height>
+        <Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+        <Fire_Min_Recharge_Seconds>10.0</Fire_Min_Recharge_Seconds>
+        <Fire_Max_Recharge_Seconds>10.0</Fire_Max_Recharge_Seconds>
+        <Fire_Pulse_Count>4</Fire_Pulse_Count>
+        <Fire_Pulse_Delay_Seconds>0.4</Fire_Pulse_Delay_Seconds>
+        <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+        <Fire_SFXEvent>Unit_Torpedo_Fire</Fire_SFXEvent>
+    </HardPoint>
+    
+    <HardPoint Name="HP_ARC_HAMMER_TURBOLASER_FRONT_LEFT">
+        <Type> HARD_POINT_WEAPON_LASER </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+        <Health>350.0</Health>
+            
+        <Model_To_Attach>EV_ARCHAMMER_HP_LC_L_00.ALO</Model_To_Attach>
+        <Attachment_Bone>HP_LC_L_00_BONE</Attachment_Bone>
+        <Collision_Mesh>HP_LC_L_00_COLL</Collision_Mesh>
+        <Damage_Decal>HP_LC_L_00_BLAST</Damage_Decal>
+        <Damage_Particles>HP_LC_L_00_EMITDAMAGE</Damage_Particles>
+			
+        <Death_Breakoff_Prop> Hardpoint_Breakoff_Arc_Hammer_Laser_Left </Death_Breakoff_Prop>
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+            
+        <Fire_Bone_A>FP_LC_L_00_00</Fire_Bone_A>
+        <Fire_Bone_B>FP_LC_L_00_01</Fire_Bone_B>
+        <Fire_Cone_Width>360</Fire_Cone_Width>
+        <Fire_Cone_Height>100.0</Fire_Cone_Height>
+        <Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+        <Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+        <Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+        <Fire_Pulse_Count>6</Fire_Pulse_Count>
+        <Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+        <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+        <Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			
+        <Fire_Inaccuracy_Distance> Fighter, 1.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Bomber, 1.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Transport, 1.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Frigate, 15.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Capital, 30.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Super, 30.0 </Fire_Inaccuracy_Distance>			
+    
+    </HardPoint>
+    
+    <HardPoint Name="HP_ARC_HAMMER_TURBOLASER_FRONT_RIGHT">
+        <Type> HARD_POINT_WEAPON_LASER </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+        <Health>350.0</Health>
+            
+        <Model_To_Attach>EV_ARCHAMMER_HP_LC_R_00.ALO</Model_To_Attach>
+        <Attachment_Bone>HP_LC_R_00_BONE</Attachment_Bone>
+        <Collision_Mesh>HP_LC_R_00_COLL</Collision_Mesh>
+        <Damage_Decal>HP_LC_R_00_BLAST</Damage_Decal>
+        <Damage_Particles>HP_LC_R_00_EMITDAMAGE</Damage_Particles>
+			
+        <Death_Breakoff_Prop> Hardpoint_Breakoff_Arc_Hammer_Laser_Right </Death_Breakoff_Prop>
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+            
+        <Fire_Bone_A>FP_LC_R_00_00</Fire_Bone_A>
+        <Fire_Bone_B>FP_LC_R_00_01</Fire_Bone_B>
+        <Fire_Cone_Width>360</Fire_Cone_Width>
+        <Fire_Cone_Height>100.0</Fire_Cone_Height>
+        <Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+        <Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+        <Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+        <Fire_Pulse_Count>6</Fire_Pulse_Count>
+        <Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+        <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+        <Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			
+        <Fire_Inaccuracy_Distance> Fighter, 1.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Bomber, 1.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Transport, 1.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Frigate, 15.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Capital, 30.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Super, 30.0 </Fire_Inaccuracy_Distance>			
+    
+    </HardPoint>
+    
+    <HardPoint Name="HP_ARC_HAMMER_TURBOLASER_BACK_LEFT">
+        <Type> HARD_POINT_WEAPON_LASER </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+        <Health>350.0</Health>
+            
+        <Attachment_Bone>HP_TLC_L_00_BONE</Attachment_Bone>
+        <Collision_Mesh>HP_TLC_L_00_COLL</Collision_Mesh>
+        <Damage_Decal>HP_TLC_L_00_BLAST</Damage_Decal>
+        <Damage_Particles>HP_TLC_L_00_EMITDAMAGE</Damage_Particles>
+            
+        <Fire_Bone_A>FP_TLC_L_00_00</Fire_Bone_A>
+        <Fire_Bone_B>FP_TLC_L_00_00</Fire_Bone_B>
+        <Fire_Cone_Width>70</Fire_Cone_Width>
+        <Fire_Cone_Height>90.0</Fire_Cone_Height>
+        <Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+        <Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+        <Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+        <Fire_Pulse_Count>6</Fire_Pulse_Count>
+        <Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+        <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+        <Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			
+        <Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Corvette, 10.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Frigate, 5.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Super, 5.0 </Fire_Inaccuracy_Distance>			
+    
+    </HardPoint>
+    
+    <HardPoint Name="HP_ARC_HAMMER_TURBOLASE_BACK_RIGHT">
+        <Type> HARD_POINT_WEAPON_LASER </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+        <Health>350.0</Health>
+            
+        <Attachment_Bone>HP_TLC_R_00_BONE</Attachment_Bone>
+        <Collision_Mesh>HP_TLC_R_00_COLL</Collision_Mesh>
+        <Damage_Decal>HP_TLC_R_00_BLAST</Damage_Decal>
+        <Damage_Particles>HP_TLC_R_00_EMITDAMAGE</Damage_Particles>
+            
+        <Fire_Bone_A>FP_TLC_R_00_01</Fire_Bone_A>
+        <Fire_Bone_B>FP_TLC_R_00_01</Fire_Bone_B>
+        <Fire_Cone_Width>70</Fire_Cone_Width>
+        <Fire_Cone_Height>90.0</Fire_Cone_Height>
+        <Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+        <Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+        <Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+        <Fire_Pulse_Count>6</Fire_Pulse_Count>
+        <Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+        <Fire_Range_Distance>2000.0</Fire_Range_Distance>
+        <Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			
+        <Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Corvette, 10.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Frigate, 5.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+        <Fire_Inaccuracy_Distance> Super, 5.0 </Fire_Inaccuracy_Distance>			
+    
+    </HardPoint>
+    
+    <HardPoint Name="HP_ARC_HAMMER_ENGINES">
+        <Type> HARD_POINT_ENGINE </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
+        <Health>300.0</Health>
+		
+        <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>		
+        
+        <Attachment_Bone>HP_E_BONE</Attachment_Bone>
+        <Collision_Mesh>HP_E_COLL</Collision_Mesh>
+        <Damage_Particles>HP_E_EMITDAMAGE</Damage_Particles>
+        <Engine_Particles>HP_E_MAINENGINES</Engine_Particles>
+    </HardPoint>
+    
+    <HardPoint Name="HP_ARC_HAMMER_SHIELD_GEN">
+        <Type> HARD_POINT_SHIELD_GENERATOR </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_SHIELD_GENERATOR_HARDPOINT</Tooltip_Text>
+        <Health>200.0</Health>
+		
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Shields_Death</Death_Explosion_SFXEvent>
+        
+        <Attachment_Bone>HP_SHLD_00_BONE</Attachment_Bone>
+        <Collision_Mesh>HP_SHLD_00_COLL</Collision_Mesh>
+        <Damage_Decal>HP_SHLD_00_BLAST</Damage_Decal>
+        <Damage_Particles>HP_SHLD_00_EMITDAMAGE</Damage_Particles>
+    </HardPoint>
+	
+    <HardPoint Name="HP_ARC_HAMMER_FIGHTER_BAY">
+        <Type> HARD_POINT_FIGHTER_BAY </Type>
+        <Is_Targetable>Yes</Is_Targetable>
+        <Is_Destroyable>Yes</Is_Destroyable>
+        <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
+        <Health>175.0</Health>
+		
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+		
+        <Attachment_Bone>HP_HB_BONE</Attachment_Bone>
+        <Collision_Mesh>HP_HB_BONE</Collision_Mesh>
+        <Damage_Particles>HP_HB_EMITDAMAGE</Damage_Particles>
+    </HardPoint>
+
+</HardPoints>
+

@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+
+<SFXEvents>	
+
+	<SFXEvent Name="Unit_Light_Saber_On_Green">
+        <Use_Preset>Preset_GUN</Use_Preset>
+        <Samples>Data\Audio\SFX\Lightsaber\LS_Green_Saber_On.wav</Samples>
+        <Min_Volume>80</Min_Volume>
+        <Max_Volume>80</Max_Volume>
+    </SFXEvent>
+
+	<SFXEvent Name="Unit_Light_Saber_Off_Green">
+        <Use_Preset>Preset_GUN</Use_Preset>
+        <Samples>LS_Off_1</Samples>
+        <Min_Volume>70</Min_Volume>
+        <Max_Volume>70</Max_Volume>
+    </SFXEvent>
+
+</SFXEvents>

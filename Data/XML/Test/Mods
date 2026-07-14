@@ -1,0 +1,4 @@
+<script>start("c:\\Program Files (x86)\\Steam\\steamapps\\common\\Star Wars Empire at War\\corruption\\Mods\\");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("EAW_FOC_Changes_Mod","EAW_FOC_Changes_Mod",1,0,"0 B",1772079295,"2/26/26, 4:14:55 AM");</script>
+<script>addRow("EAW_FOC_Palpatine_SSD","EAW_FOC_Palpatine_SSD",1,0,"0 B",1771655764,"2/21/26, 6:36:04 AM");</script>

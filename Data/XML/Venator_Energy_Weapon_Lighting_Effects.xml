@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LightningEffects>
+
+    <LightningEffect name="Venator_Energy_Weapon">
+		
+		<Texture_Name>lightning_default.tga</Texture_Name>
+		<Texture_Repeat>0.0</Texture_Repeat>
+		<Texture_Scroll>0.0</Texture_Scroll>
+		
+		<Width_Max>3</Width_Max>
+		<Width_Min>.3</Width_Min>
+		<Displace>0.05, 0.05, 0.05</Displace>
+		<Detail>2</Detail>	
+		<Color_Start>0,4,255,0</Color_Start>
+		<Color_End>0,174,255,0</Color_End>
+		<Fadeout_Time_Max>0.1</Fadeout_Time_Max>
+		<Fadeout_Time_Min>0.0</Fadeout_Time_Min>
+		
+		<Number_Bolts>5</Number_Bolts>
+		<Bolt_Creation_Interval_Min>0.0</Bolt_Creation_Interval_Min> 
+		<Bolt_Creation_Interval_Max>0.1</Bolt_Creation_Interval_Max> 
+        <Update_All>true</Update_All>
+		
+	</LightningEffect>
+
+</LightningEffects>
