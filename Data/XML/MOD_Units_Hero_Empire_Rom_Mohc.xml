@@ -88,8 +88,9 @@
 		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>2000.0</Targeting_Max_Attack_Distance>
 
-		<HardPoints> 
-			HP_ARC_HAMMER_ION_CANNON,
+		<HardPoints>
+			<!-- HP_ARC_HAMMER_ION_CANNON, -->			<!-- NOT CURRENTLY WORKING-->
+			HP_ARC_HAMMER_PROTON_TORPEDO,
 			HP_ARC_HAMMER_TURBOLASER_FRONT_LEFT,
 			HP_ARC_HAMMER_TURBOLASER_FRONT_RIGHT,
 			HP_ARC_HAMMER_TURBOLASER_BACK_LEFT,
