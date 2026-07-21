@@ -8,28 +8,27 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   create_release:
-    name: Create GitHub Release
+    name: Create GitHub Release and open RELEASE_NOTES PR
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          tags: true
           persist-credentials: true
 
       - name: Find tag that points to HEAD
         id: find_tag
         run: |
-          tags=$(git tag --points-at HEAD)
+          tags=$(git tag --points-at HEAD || true)
           echo "tags=$tags" >> $GITHUB_OUTPUT
           if [ -z "$tags" ]; then
             echo "no_tag=true" >> $GITHUB_OUTPUT
           else
-            # prefer a semantic version tag starting with v, otherwise take first
             match=$(echo "$tags" | grep -E '^v' | head -n1 || true)
             if [ -n "$match" ]; then
               tag_name="$match"
@@ -62,52 +61,108 @@ jobs:
           echo "prev=$prev" >> $GITHUB_OUTPUT
         shell: bash
 
-      - name: Create tag from VERSION if updated
-        id: create_tag
-        if: steps.find_tag.outputs.no_tag == 'true' && steps.read_version.outputs.current != '' && steps.prev_version.outputs.prev != steps.read_version.outputs.current
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Determine tag to use
+        id: determine_tag
         run: |
-          ver=${{ steps.read_version.outputs.current }}
-          if [[ "$ver" != v* ]]; then
-            tag="v$ver"
-          else
-            tag="$ver"
-          fi
-          if git rev-parse "refs/tags/$tag" >/dev/null 2>&1; then
-            echo "Tag $tag already exists; skipping tag creation."
-            echo "tag_created=false" >> $GITHUB_OUTPUT
-            echo "tag_name=$tag" >> $GITHUB_OUTPUT
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git tag -a "$tag" -m "Release $tag"
-          git push origin "$tag"
-          echo "tag_created=true" >> $GITHUB_OUTPUT
-          echo "tag_name=$tag" >> $GITHUB_OUTPUT
-        shell: bash
-
-      - name: Determine release tag
-        id: release_tag
-        run: |
+          # If a tag points at HEAD, use it; otherwise, if VERSION changed, create a tag name from VERSION (server-side)
           if [ "${{ steps.find_tag.outputs.no_tag }}" != "true" ]; then
-            echo "release_tag=${{ steps.find_tag.outputs.tag_name }}" >> $GITHUB_OUTPUT
+            echo "tag_name=${{ steps.find_tag.outputs.tag_name }}" >> $GITHUB_OUTPUT
+          elif [ -n "${{ steps.read_version.outputs.current }}" ] && [ "${{ steps.read_version.outputs.current }}" != "${{ steps.prev_version.outputs.prev }}" ]; then
+            ver=${{ steps.read_version.outputs.current }}
+            if [[ "$ver" != v* ]]; then
+              echo "tag_name=v$ver" >> $GITHUB_OUTPUT
+            else
+              echo "tag_name=$ver" >> $GITHUB_OUTPUT
+            fi
           else
-            echo "release_tag=${{ steps.create_tag.outputs.tag_name }}" >> $GITHUB_OUTPUT
+            echo "tag_name=" >> $GITHUB_OUTPUT
           fi
         shell: bash
 
-      - name: Skip if no tag on merged commit and no VERSION bump
-        if: steps.release_tag.outputs.release_tag == ''
-        run: |
-          echo "No tag and VERSION not updated — nothing to release."
-
-      - name: Create GitHub release
-        if: steps.release_tag.outputs.release_tag != ''
-        uses: actions/create-release@v1
-        with:
-          tag_name: ${{ steps.release_tag.outputs.release_tag }}
-          generate_release_notes: true
+      - name: Create or get release and create RELEASE_NOTES PR
+        uses: actions/github-script@v6
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG_NAME: ${{ steps.determine_tag.outputs.tag_name }}
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const tag = process.env.TAG_NAME;
+            if (!tag) {
+              core.info('No tag determined and VERSION not changed — nothing to release.');
+              return;
+            }
+            const { owner, repo } = context.repo;
+            let release;
+            // Try to get existing release by tag
+            try {
+              const res = await github.rest.repos.getReleaseByTag({ owner, repo, tag });
+              release = res.data;
+              core.info(`Found existing release for ${tag}`);
+            } catch (err) {
+              core.info(`No existing release for ${tag}, creating one`);
+              const res = await github.rest.repos.createRelease({ owner, repo, tag_name: tag, target_commitish: context.sha, name: tag, generate_release_notes: true });
+              release = res.data;
+            }
+
+            const body = release.body || '';
+            // Prepare release notes content to append
+            const date = (new Date()).toISOString().split('T')[0];
+            const heading = `## ${tag} — ${date}\n\n`;
+            const newSection = heading + body + '\n\n';
+
+            const branchName = `release-notes/${tag}`.replace(/[^a-zA-Z0-9/._-]/g, '-');
+            // get default branch SHA
+            const { data: mainRef } = await github.rest.repos.get({ owner, repo });
+            const defaultBranch = mainRef.default_branch || 'main';
+            const mainRefData = await github.rest.git.getRef({ owner, repo, ref: `heads/${defaultBranch}` });
+            const mainSha = mainRefData.data.object.sha;
+
+            // Create branch if missing
+            try {
+              await github.rest.git.createRef({ owner, repo, ref: `refs/heads/${branchName}`, sha: mainSha });
+            } catch (e) {
+              core.info(`Branch refs/heads/${branchName} already exists`);
+            }
+
+            // Try to read RELEASE_NOTES.md on the target branch first
+            let notesContent = '';
+            let notesSha = undefined;
+            try {
+              const existingBranch = await github.rest.repos.getContent({ owner, repo, path: 'RELEASE_NOTES.md', ref: branchName });
+              const file = Array.isArray(existingBranch.data) ? existingBranch.data[0] : existingBranch.data;
+              notesSha = file.sha;
+              notesContent = Buffer.from(file.content, file.encoding).toString('utf8');
+            } catch (e) {
+              // Not found on branch; try default branch
+              try {
+                const existingMain = await github.rest.repos.getContent({ owner, repo, path: 'RELEASE_NOTES.md', ref: defaultBranch });
+                const fileMain = Array.isArray(existingMain.data) ? existingMain.data[0] : existingMain.data;
+                notesContent = Buffer.from(fileMain.content, fileMain.encoding).toString('utf8');
+                notesSha = fileMain.sha;
+              } catch (e2) {
+                core.info('RELEASE_NOTES.md not found; creating new one');
+              }
+            }
+
+            const updated = (notesContent || '') + '\n' + newSection;
+
+            // Prepare params for createOrUpdate
+            const params = {
+              owner,
+              repo,
+              path: 'RELEASE_NOTES.md',
+              message: `Add release notes for ${tag}`,
+              content: Buffer.from(updated, 'utf8').toString('base64'),
+              branch: branchName
+            };
+            if (notesSha) params.sha = notesSha;
+            await github.rest.repos.createOrUpdateFileContents(params);
+
+            // Create PR (non-draft) if missing
+            const prs = await github.rest.pulls.list({ owner, repo, head: `${owner}:${branchName}`, base: defaultBranch });
+            if (prs.data.length === 0) {
+              const pr = await github.rest.pulls.create({ owner, repo, title: `Add release notes for ${tag}`, head: branchName, base: defaultBranch, body: `This PR adds the generated release notes for ${tag}.\n\nRelease: ${release.html_url}`, draft: false });
+              core.info(`Created PR: ${pr.data.html_url}`);
+            } else {
+              core.info(`PR already exists: ${prs.data[0].html_url}`);
+            }
