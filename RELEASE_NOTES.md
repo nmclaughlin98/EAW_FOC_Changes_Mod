@@ -17,5 +17,10 @@ Notes
 - If you want automation to append generated release notes into this file on every release, say so and I can update the workflow to fetch generated release notes and commit them here.
 
 ## v1.0.1 — 21-07-2026
-- Initial release: added new units and balance changes.
-- Fixed various XML typos.
+- GH Actions updates
+
+## v1.0.2 — 21-07-2026
+- GH Actions updates
+
+## v1.0.3 — 21-07-2026
+- GH Actions updates
