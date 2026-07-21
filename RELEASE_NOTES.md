@@ -47,3 +47,11 @@ Notes
 - Require VERSION bump: skip release-notes/* branches\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
 - Release workflow: use commit-based notes, DD/MM/YYYY heading, open release-notes PR (no auto-push)\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
 
+
+## v1.1.0 — 21/07/2026
+
+- Fix workflow expressions in pr-version-label: use !startsWith(...)
+- Fix workflow expressions: replace not(...) with !startsWith(...)
+- Bumping release for new version
+- Updating Venator Model and Icons
+
