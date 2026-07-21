@@ -20,6 +20,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Skip labeling for release-notes branches
+        if: startsWith(github.head_ref, 'release-notes/')
+        run: |
+          echo "PR is from a release-notes branch; skipping labeling and review request."
+
       - name: Fetch main branch
         run: git fetch origin main:main
 
