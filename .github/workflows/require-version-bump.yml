@@ -19,14 +19,16 @@ jobs:
           fetch-depth: 0
 
       - name: Skip check for release-notes branches
-        if: startsWith(github.head_ref, 'release-notes/')
+        if: ${{ startsWith(github.head_ref, 'release-notes/') }}
         run: |
           echo "PR is from a release-notes branch; skipping VERSION check."
 
       - name: Fetch main branch
+        if: ${{ not(startsWith(github.head_ref, 'release-notes/')) }}
         run: git fetch origin main:main
 
       - name: Check that VERSION was modified
+        if: ${{ not(startsWith(github.head_ref, 'release-notes/')) }}
         env:
           VERSION_FILE: VERSION
         run: |
