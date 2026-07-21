@@ -24,20 +24,10 @@ Notes
 
 ## v1.0.3 — 21-07-2026
 - GH Actions updates
-## v1.0.5 — 2026-07-21
 
-## What's Changed
-* Gh actions workflows by @nmclaughlin98 in https://github.com/nmclaughlin98/EAW_FOC_Changes_Mod/pull/5
+## v1.0.4 — 21-07-2026
+- GH Actions updates
 
-
-**Full Changelog**: https://github.com/nmclaughlin98/EAW_FOC_Changes_Mod/compare/v1.0.4...v1.0.5
-
-
-## v1.0.5 — 2026-07-21
-
-## What's Changed
-* Gh actions workflows by @nmclaughlin98 in https://github.com/nmclaughlin98/EAW_FOC_Changes_Mod/pull/5
-
-
-**Full Changelog**: https://github.com/nmclaughlin98/EAW_FOC_Changes_Mod/compare/v1.0.4...v1.0.5
+## v1.0.5 — 21-07-2026
+- GH Actions updates
 
