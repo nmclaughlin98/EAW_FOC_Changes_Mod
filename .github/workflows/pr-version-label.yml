@@ -26,19 +26,19 @@ jobs:
           echo "PR is from a release-notes branch; skipping labeling and review request."
 
       - name: Fetch main branch
-        if: ${{ not(startsWith(github.head_ref, 'release-notes/')) }}
+        if: ${{ !startsWith(github.head_ref, 'release-notes/') }}
         run: git fetch origin main:main
 
       - name: Get changed files
         id: changes
-        if: ${{ not(startsWith(github.head_ref, 'release-notes/')) }}
+        if: ${{ !startsWith(github.head_ref, 'release-notes/') }}
         run: |
           files=$(git diff --name-only origin/main...HEAD || true)
           echo "files=$files" >> $GITHUB_OUTPUT
         shell: bash
 
       - name: Add label and request changes if VERSION not modified
-        if: ${{ not(startsWith(github.head_ref, 'release-notes/')) }}
+        if: ${{ !startsWith(github.head_ref, 'release-notes/') }}
         uses: actions/github-script@v8
         env:
           FILES_CHANGED: ${{ steps.changes.outputs.files }}
