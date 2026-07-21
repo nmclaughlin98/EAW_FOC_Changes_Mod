@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
@@ -38,7 +38,7 @@ jobs:
         shell: bash
 
       - name: Add label and request changes if VERSION not modified
-        uses: actions/github-script@v6
+        uses: actions/github-script@v8
         env:
           FILES_CHANGED: ${{ steps.changes.outputs.files }}
           PR_NUMBER: ${{ github.event.pull_request.number }}

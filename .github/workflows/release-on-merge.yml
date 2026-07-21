@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
           persist-credentials: true
@@ -92,7 +92,7 @@ jobs:
         shell: bash
 
       - name: Create or get release and create RELEASE_NOTES PR
-        uses: actions/github-script@v6
+        uses: actions/github-script@v8
         env:
           TAG_NAME: ${{ steps.determine_tag.outputs.tag_name }}
           COMMIT_NOTES: ${{ steps.commit_notes.outputs.notes }}
