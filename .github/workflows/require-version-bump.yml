@@ -1,0 +1,38 @@
+name: Require version bump in PR
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  require_version_bump:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch main branch
+        run: git fetch origin main:main
+
+      - name: Check that VERSION was modified
+        env:
+          VERSION_FILE: VERSION
+        run: |
+          echo "Checking files changed against origin/main..."
+          files=$(git diff --name-only origin/main...HEAD || true)
+          echo "$files"
+          if echo "$files" | grep -qx "$VERSION_FILE"; then
+            echo "VERSION file modified — OK."
+            exit 0
+          else
+            echo "ERROR: Pull request must modify the $VERSION_FILE file to bump the version."
+            echo "Please update the $VERSION_FILE file (e.g., change version string) in this PR."
+            exit 1
+          fi
