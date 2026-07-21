@@ -19,6 +19,7 @@ jobs:
         with:
           fetch-depth: 0
           tags: true
+          persist-credentials: true
 
       - name: Find tag that points to HEAD
         id: find_tag
@@ -39,16 +40,74 @@ jobs:
           fi
         shell: bash
 
-      - name: Skip if no tag on merged commit
-        if: steps.find_tag.outputs.no_tag == 'true'
+      - name: Read current VERSION
+        id: read_version
         run: |
-          echo "No tag points to HEAD — nothing to release."
+          if [ -f VERSION ]; then
+            current=$(cat VERSION | tr -d '\\r\\n' | tr -d '[:space:]')
+            echo "current=$current" >> $GITHUB_OUTPUT
+          else
+            echo "current=" >> $GITHUB_OUTPUT
+          fi
+        shell: bash
+
+      - name: Read previous VERSION
+        id: prev_version
+        run: |
+          prev=""
+          if git rev-parse --verify HEAD^ >/dev/null 2>&1; then
+            prev=$(git show HEAD^:VERSION 2>/dev/null || true)
+            prev=$(echo "$prev" | tr -d '\\r\\n' | tr -d '[:space:]')
+          fi
+          echo "prev=$prev" >> $GITHUB_OUTPUT
+        shell: bash
+
+      - name: Create tag from VERSION if updated
+        id: create_tag
+        if: steps.find_tag.outputs.no_tag == 'true' && steps.read_version.outputs.current != '' && steps.prev_version.outputs.prev != steps.read_version.outputs.current
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ver=${{ steps.read_version.outputs.current }}
+          if [[ "$ver" != v* ]]; then
+            tag="v$ver"
+          else
+            tag="$ver"
+          fi
+          if git rev-parse "refs/tags/$tag" >/dev/null 2>&1; then
+            echo "Tag $tag already exists; skipping tag creation."
+            echo "tag_created=false" >> $GITHUB_OUTPUT
+            echo "tag_name=$tag" >> $GITHUB_OUTPUT
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git tag -a "$tag" -m "Release $tag"
+          git push origin "$tag"
+          echo "tag_created=true" >> $GITHUB_OUTPUT
+          echo "tag_name=$tag" >> $GITHUB_OUTPUT
+        shell: bash
+
+      - name: Determine release tag
+        id: release_tag
+        run: |
+          if [ "${{ steps.find_tag.outputs.no_tag }}" != "true" ]; then
+            echo "release_tag=${{ steps.find_tag.outputs.tag_name }}" >> $GITHUB_OUTPUT
+          else
+            echo "release_tag=${{ steps.create_tag.outputs.tag_name }}" >> $GITHUB_OUTPUT
+          fi
+        shell: bash
+
+      - name: Skip if no tag on merged commit and no VERSION bump
+        if: steps.release_tag.outputs.release_tag == ''
+        run: |
+          echo "No tag and VERSION not updated — nothing to release."
 
       - name: Create GitHub release
-        if: steps.find_tag.outputs.no_tag != 'true'
+        if: steps.release_tag.outputs.release_tag != ''
         uses: actions/create-release@v1
         with:
-          tag_name: ${{ steps.find_tag.outputs.tag_name }}
+          tag_name: ${{ steps.release_tag.outputs.release_tag }}
           generate_release_notes: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
