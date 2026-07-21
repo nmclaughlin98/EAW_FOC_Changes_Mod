@@ -20,6 +20,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Skip labeling for release-notes branches
+        if: startsWith(github.head_ref, 'release-notes/')
+        run: |
+          echo "PR is from a release-notes branch; skipping labeling and review request."
+
       - name: Fetch main branch
         run: git fetch origin main:main
 
@@ -27,7 +32,9 @@ jobs:
         id: changes
         run: |
           files=$(git diff --name-only origin/main...HEAD || true)
-          echo "files=$files" >> $GITHUB_OUTPUT
+          echo "files<<EOF" >> $GITHUB_OUTPUT
+          echo "$files" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
         shell: bash
 
       - name: Add label and request changes if VERSION not modified
