@@ -7,17 +7,17 @@
         <Encyclopedia_Good_Against> Corellian_Corvette Interceptor4_Frigate Nebulon_B_Frigate </Encyclopedia_Good_Against>
         <Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat MC30_Frigate </Encyclopedia_Vulnerable_To>
         <GUI_Row> 1 </GUI_Row>
-        <Space_Model_Name>NV_JEDICRUISER.ALO</Space_Model_Name>
+        <Space_Model_Name>REV_VENATOR.ALO</Space_Model_Name>
 
         <Ranking_In_Category>5</Ranking_In_Category>
 
         <GUI_Bracket_Height>500</GUI_Bracket_Height>
         <GUI_Bracket_Size>2</GUI_Bracket_Size>
 
-        <Select_Box_Scale>300</Select_Box_Scale>
-        <Select_Box_Z_Adjust>-10</Select_Box_Z_Adjust>
+        <Select_Box_Scale>1200</Select_Box_Scale>
+        <Select_Box_Z_Adjust>-80</Select_Box_Z_Adjust>
 
-        <Scale_Factor>1.9</Scale_Factor>
+        <Scale_Factor>0.57</Scale_Factor>
         <Mass>0.9995</Mass>
         <Dense_FOW_Reveal_Range_Multiplier>0.24</Dense_FOW_Reveal_Range_Multiplier>
         <Multisample_FOW_Check>Yes</Multisample_FOW_Check>
@@ -30,7 +30,7 @@
         <Max_Rate_Of_Turn>0.5</Max_Rate_Of_Turn>
         <MovementClass> Space </MovementClass>
         <Space_Layer> Capital </Space_Layer>
-        <Layer_Z_Adjust>-270.0</Layer_Z_Adjust>
+        <Layer_Z_Adjust>-250.0</Layer_Z_Adjust>
         <Max_Rate_Of_Roll>0.15</Max_Rate_Of_Roll>
         <Bank_Turn_Angle>5</Bank_Turn_Angle>
         <OverrideAcceleration> .02 </OverrideAcceleration>
@@ -72,12 +72,12 @@
 
         <!-- Set to spawn all units once and then not continue - no reserves -->
 
-        <Starting_Spawned_Units_Tech_0>V-Wing_Fighter_Empire_Squadron, 3</Starting_Spawned_Units_Tech_0>
-        <Starting_Spawned_Units_Tech_0>Y-Wing_Empire_Squadron, 3</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>V-Wing_Fighter_Empire_Squadron, 2</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>Y-Wing_Empire_Squadron, 1</Starting_Spawned_Units_Tech_0>
         <Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 
-        <Reserve_Spawned_Units_Tech_0>V-Wing_Fighter_Empire_Squadron, 10</Reserve_Spawned_Units_Tech_0>
-        <Reserve_Spawned_Units_Tech_0>Y-Wing_Empire_Squadron, 6</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>V-Wing_Fighter_Empire_Squadron, 5</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>Y-Wing_Empire_Squadron, 2</Reserve_Spawned_Units_Tech_0>
 
 
         <Behavior> SELECTABLE, DUMMY_STARSHIP </Behavior>
@@ -105,17 +105,25 @@
         <Targeting_Max_Attack_Distance>1500.0</Targeting_Max_Attack_Distance>
 
         <HardPoints>
-            HP_Venator_Class_SD_Shield_Gen,
-            HP_Venator_Class_SD_Engines,
+			HP_Venator_Class_SD_Shield_Gen,
+			HP_Venator_Class_SD_Engines,
+			HP_Venator_Class_SD_Fighter_Bay,
+			HP_Venator_Class_SD_SPHA,
             HP_Venator_Class_SD_FL_TURBO,
-            HP_Venator_Class_SD_FR_TURBO,
-            HP_Venator_Class_SD_ML_ION,
-            HP_Venator_Class_SD_MR_ION,
-            HP_Venator_Class_SD_BL_TURBO,
-            HP_Venator_Class_SD_BR_TURBO,
-            HP_Venator_Class_SD_Tractor_Beam,
-            HP_Venator_Class_SD_Fighter_Bay_00,
-            HP_Venator_Class_SD_Fighter_Bay_01
+			HP_Venator_Class_SD_FR_TURBO,
+			HP_Venator_Class_SD_ML_ION,
+			HP_Venator_Class_SD_MR_ION,
+			HP_Venator_Class_SD_BL_TURBO,
+			HP_Venator_Class_SD_BR_TURBO,
+            HP_Venator_Class_SD_Torpedo_00-UNUSED,
+            HP_Venator_Class_SD_LC00-UNUSED,
+			HP_Venator_Class_SD_LC01-UNUSED,
+			HP_Venator_Class_SD_LC02-UNUSED,
+			HP_Venator_Class_SD_LC03-UNUSED,
+            HP_Venator_Class_SD_Turret01-UNUSED,
+			HP_Venator_Class_SD_Turret03-UNUSED,
+			HP_Venator_Class_SD_Turret04-UNUSED,
+            HP_Venator_Class_SD_Turret06-UNUSED,
         </HardPoints>
 
         <SFXEvent_Select>Unit_Select_Star_Destroyer</SFXEvent_Select>
@@ -166,7 +174,7 @@
         <CategoryMask> Capital | AntiFrigate </CategoryMask>
         <Icon_Name>I_BUTTON_VENATOR.tga</Icon_Name>
         <GUI_Model_Name>EV_StarDestroyer_hulk.ALO</GUI_Model_Name>
-        <GUI_Distance>1000</GUI_Distance>
+        <GUI_Distance>1700</GUI_Distance>
         <GUI_Offset>0 0 0</GUI_Offset>
         <GUI_Velocity>45</GUI_Velocity>
         <Victory_Relevant>yes</Victory_Relevant>
@@ -189,17 +197,6 @@
         <!-- Non-Hero unit abilities description -->
         <Unit_Abilities_Data SubObjectList="Yes">
             <!-- Primary ability -->
-            <Unit_Ability>
-                <Type>ENERGY_WEAPON</Type>
-                <Mod_Multiplier>SPEED_MULTIPLIER, 0.8f</Mod_Multiplier>
-                <GUI_Activated_Ability_Name> Piet_Energy_Weapon_Attack_Ability </GUI_Activated_Ability_Name>                <!--
-                GUI Command Bar support -->
-                <Recharge_Seconds>10</Recharge_Seconds>
-                <Expiration_Seconds>5</Expiration_Seconds>
-                <SFXEvent_Target_Ability> Unit_Energy_Blast_Piett </SFXEvent_Target_Ability>
-                <SFXEvent_Special_Ability_Loop> Unit_Star_Destroyer_Energy_Blast </SFXEvent_Special_Ability_Loop>
-                <Supports_Autofire>True</Supports_Autofire>
-            </Unit_Ability>
 
             <Unit_Ability>
                 <Type>POWER_TO_WEAPONS</Type>
@@ -213,37 +210,6 @@
                 <Alternate_Icon_Name>i_sa_assault.tga</Alternate_Icon_Name>
             </Unit_Ability>
         </Unit_Abilities_Data>
-
-        <Abilities SubObjectList="Yes">
-            <Tractor_Beam_Attack_Ability Name="SD_Tractor_Beam_Attack_Ability">
-                <Activation_Style> User_Input </Activation_Style>
-                <Applicable_Unit_Categories>Transport | Corvette | Frigate</Applicable_Unit_Categories>
-                <Applicable_Unit_Types>Millennium_Falcon</Applicable_Unit_Types>
-                <Excluded_Unit_Types>Buzz_Droids</Excluded_Unit_Types>
-                <Activation_Min_Range>10</Activation_Min_Range>
-                <Activation_Max_Range>1000</Activation_Max_Range>
-
-
-                <!-- Modifiers. If 0 - no modifier is applied, 1 - "100% increase or decrease" -->
-                <Target_Speed_Decrease_Percent>0.75</Target_Speed_Decrease_Percent>
-                <Stacking_Category>0</Stacking_Category>
-            </Tractor_Beam_Attack_Ability>
-
-            <Energy_Weapon_Attack_Ability Name="Piet_Energy_Weapon_Attack_Ability">
-                <Activation_Style> User_Input </Activation_Style>
-                <Applicable_Unit_Categories>Capital | Corvette | Frigate | Fighter | Bomber |
-                    Transport</Applicable_Unit_Categories>
-                <Applicable_Unit_Types />
-                <Owner_Particle_Effect>Piet_Powerup_Particle_Effect</Owner_Particle_Effect>
-                <Owner_Particle_Bone_Name>HP_trac_bone</Owner_Particle_Bone_Name>
-                <Activation_Min_Range>0</Activation_Min_Range>
-                <Activation_Max_Range>800</Activation_Max_Range>
-
-                <!-- Modifiers. If 0 - no modifier is applied, 1 - "100% increase or decrease" -->
-                <Damage_Per_Frame>50</Damage_Per_Frame>
-            </Energy_Weapon_Attack_Ability>
-
-        </Abilities>
 
         <Special_Ability>
             Venator_Blue_Bombardment
@@ -268,38 +234,46 @@
         <Variant_Of_Existing_Type>Generic_Venator_Class_Star_Destroyer</Variant_Of_Existing_Type>
         <Tech_Level>2</Tech_Level>
 
-        <HardPoints>
-            HP_Venator_Class_SD_Shield_Gen,
-            HP_Venator_Class_SD_Engines,
-            HP_Venator_Class_SD_FL_TURBO,
-            HP_Venator_Class_SD_FR_TURBO,
-            HP_Venator_Class_SD_ML_ION,
-            HP_Venator_Class_SD_MR_ION,
-            HP_Venator_Class_SD_BL_TURBO,
-            HP_Venator_Class_SD_BR_TURBO,
-            HP_Venator_Class_SD_Tractor_Beam,
-            HP_Venator_Class_SD_Fighter_Bay_00,
-            HP_Venator_Class_SD_Fighter_Bay_01
-        </HardPoints>
+        <!-- <HardPoints>
+			N_HP_Venator_Class_SD_Shield_Gen,
+			N_HP_Venator_Class_SD_Engines,
+			N_HP_Venator_Class_SD_Fighter_Bay,
+			N_HP_Venator_Class_SD_SPHA,
+			N_HP_Venator_Class_SD_Torpedo_00,
+			N_HP_Venator_Class_SD_Turret00,
+			N_HP_Venator_Class_SD_Turret01,
+			N_HP_Venator_Class_SD_Turret02,
+			N_HP_Venator_Class_SD_Turret03,
+			N_HP_Venator_Class_SD_Turret04,
+			N_HP_Venator_Class_SD_Turret05,
+			N_HP_Venator_Class_SD_Turret06,
+			N_HP_Venator_Class_SD_Turret07,
+			N_HP_Venator_Class_SD_LC00,
+			N_HP_Venator_Class_SD_LC01,
+			N_HP_Venator_Class_SD_LC02,
+			N_HP_Venator_Class_SD_LC03,
+			N_HP_Venator_Class_SD_TL00,
+			N_HP_Venator_Class_SD_TL01
+        </HardPoints> -->
 
         <Population_Value>3</Population_Value>
     </SpaceUnit>
 
     <SpaceUnit Name="Venator_Class_Star_Destroyer_Death_Clone">
-        <Text_ID>TEXT_UNIT_JEDI_CRUISER</Text_ID>
-        <Space_Model_Name>NV_JediCruiser_D.ALO</Space_Model_Name>
-        <xxxSpace_Model_Name>NV_JediCruiser_D.ALO</xxxSpace_Model_Name>
+        <Text_ID>VENATOR_CLASS_STAR_DESTROYER</Text_ID>
+        <Space_Model_Name>REV_VENATOR_D.ALO</Space_Model_Name>
         <Death_SFXEvent_Start_Die>Unit_Star_Destroyer_Death_SFX</Death_SFXEvent_Start_Die>
-        <Scale_Factor>1.9</Scale_Factor>
+        <Scale_Factor>0.57</Scale_Factor>
         <Layer_Z_Adjust>-300.0</Layer_Z_Adjust>
         <Max_Speed>0.25</Max_Speed>
         <Max_Rate_Of_Turn>0.4</Max_Rate_Of_Turn>
         <Max_Thrust>0.05</Max_Thrust>
-        <Max_Rate_Of_Roll>0.02</Max_Rate_Of_Roll>
+        <Max_Rate_Of_Roll>0.1</Max_Rate_Of_Roll>
         <Bank_Turn_Angle>5</Bank_Turn_Angle>
         <Affiliation>Empire</Affiliation>
-        <Ship_Class>capital_ship</Ship_Class>
+        <Ship_Class>capital</Ship_Class>
         <Glory_Cinematics>CAM_SDestroyer_Glory01.tec</Glory_Cinematics>
+        <Death_Persistence_Duration>1.3</Death_Persistence_Duration>
         <Remove_Upon_Death>true</Remove_Upon_Death>
 
     </SpaceUnit>

@@ -89,8 +89,7 @@
 		<Targeting_Max_Attack_Distance>2000.0</Targeting_Max_Attack_Distance>
 
 		<HardPoints>
-			<!-- HP_ARC_HAMMER_ION_CANNON, -->			<!-- NOT CURRENTLY WORKING-->
-			HP_ARC_HAMMER_PROTON_TORPEDO,
+			HP_ARC_HAMMER_ION_CANNON,
 			HP_ARC_HAMMER_TURBOLASER_FRONT_LEFT,
 			HP_ARC_HAMMER_TURBOLASER_FRONT_RIGHT,
 			HP_ARC_HAMMER_TURBOLASER_BACK_LEFT,
@@ -156,11 +155,12 @@
 		<Targeting_Priority_Set>Arc_Hammer_TP</Targeting_Priority_Set>
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		<Radar_Icon_Name>i_radar_capital_ship_empire.tga</Radar_Icon_Name>
-		<Radar_Icon_Scale_Land>1.5</Radar_Icon_Scale_Land>
-		<Radar_Icon_Scale_Space>1.5</Radar_Icon_Scale_Space>
+		<Radar_Icon_Name>i_radar_Executor.tga</Radar_Icon_Name>
+		<Radar_Icon_Scale_Land>1</Radar_Icon_Scale_Land>
+		<Radar_Icon_Scale_Space>1</Radar_Icon_Scale_Space>
 		<Score_Cost_Credits> 45000</Score_Cost_Credits>
 		<Population_Value>2</Population_Value>
+		<Radar_Icon_Size>0.1 0.1</Radar_Icon_Size>
 
 		<!-- Non-Hero unit abilities description -->
 		<Unit_Abilities_Data SubObjectList="Yes">
