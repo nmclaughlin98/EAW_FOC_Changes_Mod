@@ -1,0 +1,54 @@
+name: Release on merge to main
+
+# Run only when commits are pushed to main
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  create_release:
+    name: Create GitHub Release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          tags: true
+
+      - name: Find tag that points to HEAD
+        id: find_tag
+        run: |
+          tags=$(git tag --points-at HEAD)
+          echo "tags=$tags" >> $GITHUB_OUTPUT
+          if [ -z "$tags" ]; then
+            echo "no_tag=true" >> $GITHUB_OUTPUT
+          else
+            # prefer a semantic version tag starting with v, otherwise take first
+            match=$(echo "$tags" | grep -E '^v' | head -n1 || true)
+            if [ -n "$match" ]; then
+              tag_name="$match"
+            else
+              tag_name=$(echo "$tags" | head -n1)
+            fi
+            echo "tag_name=$tag_name" >> $GITHUB_OUTPUT
+          fi
+        shell: bash
+
+      - name: Skip if no tag on merged commit
+        if: steps.find_tag.outputs.no_tag == 'true'
+        run: |
+          echo "No tag points to HEAD — nothing to release."
+
+      - name: Create GitHub release
+        if: steps.find_tag.outputs.no_tag != 'true'
+        uses: actions/create-release@v1
+        with:
+          tag_name: ${{ steps.find_tag.outputs.tag_name }}
+          generate_release_notes: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
