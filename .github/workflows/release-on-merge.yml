@@ -110,34 +110,44 @@ jobs:
             const heading = `## ${tag} — ${date}\n\n`;
             const newSection = heading + body + '\n\n';
 
-            // Read existing RELEASE_NOTES.md from default branch
-            let notesSha = null;
-            let notesContent = '';
-            try {
-              const existing = await github.rest.repos.getContent({ owner, repo, path: 'RELEASE_NOTES.md' });
-              const file = Array.isArray(existing.data) ? existing.data[0] : existing.data;
-              notesSha = file.sha;
-              notesContent = Buffer.from(file.content, file.encoding).toString('utf8');
-            } catch (e) {
-              core.info('RELEASE_NOTES.md not found; will create new one');
-            }
-
-            const updated = notesContent + '\n' + newSection;
-
-            // Create a branch for the PR
             const branchName = `release-notes/${tag}`.replace(/[^a-zA-Z0-9/._-]/g, '-');
-            // Get main branch sha
-            const mainRef = await github.rest.git.getRef({ owner, repo, ref: 'heads/main' });
-            const mainSha = mainRef.data.object.sha;
-            // Create ref for new branch
+            // get default branch SHA
+            const { data: mainRef } = await github.rest.repos.get({ owner, repo });
+            const defaultBranch = mainRef.default_branch || 'main';
+            const mainRefData = await github.rest.git.getRef({ owner, repo, ref: `heads/${defaultBranch}` });
+            const mainSha = mainRefData.data.object.sha;
+
+            // Create branch if missing
             try {
               await github.rest.git.createRef({ owner, repo, ref: `refs/heads/${branchName}`, sha: mainSha });
             } catch (e) {
               core.info(`Branch refs/heads/${branchName} already exists`);
             }
 
-            // Create or update the RELEASE_NOTES.md in the new branch
-            const updateParams = {
+            // Try to read RELEASE_NOTES.md on the target branch first
+            let notesContent = '';
+            let notesSha = undefined;
+            try {
+              const existingBranch = await github.rest.repos.getContent({ owner, repo, path: 'RELEASE_NOTES.md', ref: branchName });
+              const file = Array.isArray(existingBranch.data) ? existingBranch.data[0] : existingBranch.data;
+              notesSha = file.sha;
+              notesContent = Buffer.from(file.content, file.encoding).toString('utf8');
+            } catch (e) {
+              // Not found on branch; try default branch
+              try {
+                const existingMain = await github.rest.repos.getContent({ owner, repo, path: 'RELEASE_NOTES.md', ref: defaultBranch });
+                const fileMain = Array.isArray(existingMain.data) ? existingMain.data[0] : existingMain.data;
+                notesContent = Buffer.from(fileMain.content, fileMain.encoding).toString('utf8');
+                notesSha = fileMain.sha;
+              } catch (e2) {
+                core.info('RELEASE_NOTES.md not found; creating new one');
+              }
+            }
+
+            const updated = (notesContent || '') + '\n' + newSection;
+
+            // Prepare params for createOrUpdate
+            const params = {
               owner,
               repo,
               path: 'RELEASE_NOTES.md',
@@ -145,11 +155,14 @@ jobs:
               content: Buffer.from(updated, 'utf8').toString('base64'),
               branch: branchName
             };
-            if (notesSha) updateParams.sha = notesSha;
-            await github.rest.repos.createOrUpdateFileContents(updateParams);
+            if (notesSha) params.sha = notesSha;
+            await github.rest.repos.createOrUpdateFileContents(params);
 
-            // Create a pull request
-            const prTitle = `Add release notes for ${tag}`;
-            const prBody = `This PR adds the generated release notes for ${tag}.\n\nRelease: ${release.html_url}`;
-            const pr = await github.rest.pulls.create({ owner, repo, title: prTitle, head: branchName, base: 'main', body: prBody });
-            core.info(`Created PR: ${pr.data.html_url}`);
+            // Create PR (non-draft) if missing
+            const prs = await github.rest.pulls.list({ owner, repo, head: `${owner}:${branchName}`, base: defaultBranch });
+            if (prs.data.length === 0) {
+              const pr = await github.rest.pulls.create({ owner, repo, title: `Add release notes for ${tag}`, head: branchName, base: defaultBranch, body: `This PR adds the generated release notes for ${tag}.\n\nRelease: ${release.html_url}`, draft: false });
+              core.info(`Created PR: ${pr.data.html_url}`);
+            } else {
+              core.info(`PR already exists: ${prs.data[0].html_url}`);
+            }
