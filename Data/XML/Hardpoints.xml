@@ -8,7 +8,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
-        <Health>350.0</Health>  <!-- Was 250 -->
+        <Health>350.0</Health>        <!-- Was 250 -->
 
         <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -274,7 +274,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>EV_StarDestroyer_HP00_E.alo</Model_To_Attach>
-        <Attachment_Bone>HP_E_BONE</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_BONE</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -290,9 +290,9 @@
         <Collision_Mesh>SPAWN_00</Collision_Mesh>
         <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
         <Health>250.0</Health>
-        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>  <!--
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>        <!--
         STUBBED PLACEHOLDER -->
-        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent> <!-- STUBBED
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>        <!-- STUBBED
         PLACEHOLDER -->
     </HardPoint>
 
@@ -308,9 +308,9 @@
         <Damage_Decal>HP_TRAC_BLAST</Damage_Decal>
         <Damage_Particles>HP_TRAC_EMITDAMAGE</Damage_Particles>
 
-        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>  <!--
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>        <!--
         STUBBED PLACEHOLDER -->
-        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent> <!-- STUBBED
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>        <!-- STUBBED
         PLACEHOLDER -->
     </HardPoint>
 
@@ -578,7 +578,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>RV_MonCalCruiser_HP00_E.alo</Model_To_Attach>
-        <Attachment_Bone>HP_E_BONE</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_BONE</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -594,9 +594,9 @@
         <Collision_Mesh>MONCALCRUISER</Collision_Mesh>
         <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
         <Health>250.0</Health>
-        <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>  <!--
+        <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>        <!--
         STUBBED PLACEHOLDER -->
-        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent> <!-- STUBBED
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>        <!-- STUBBED
         PLACEHOLDER -->
     </HardPoint>
 
@@ -612,7 +612,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>RV_Corvette_Leia_HP00_E.alo</Model_To_Attach>
-        <Attachment_Bone>HP_E_BONE</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_BONE</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -1385,7 +1385,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>RV_nebulonb_HP00_E.alo</Model_To_Attach>
-        <Attachment_Bone>HP_E_BONE</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_BONE</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -1635,7 +1635,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
-        <Health>1000</Health> <!-- was 260 -->
+        <Health>1000</Health>        <!-- was 260 -->
 
         <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
@@ -1787,7 +1787,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>EV_VictoryStarDestroyer_HP00_E.alo</Model_To_Attach>
-        <Attachment_Bone>HP_E_BONE</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_BONE</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -1803,9 +1803,9 @@
         <Collision_Mesh>SPAWN_00</Collision_Mesh>
         <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
         <Health>100.0</Health>
-        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>  <!--
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>        <!--
         STUBBED PLACEHOLDER -->
-        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent> <!-- STUBBED
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>        <!-- STUBBED
         PLACEHOLDER -->
     </HardPoint>
 
@@ -2007,7 +2007,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Shields_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>EV_Interdictor_HP00_C-B.alo</Model_To_Attach>
-        <Attachment_Bone>HP_C-B_BONE</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_C-B_BONE</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_C-B_COLL</Collision_Mesh>
         <Damage_Decal>HP_C-B_BLAST</Damage_Decal>
@@ -2025,7 +2025,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>EV_Interdictor_HP00_E.alo</Model_To_Attach>
-        <Attachment_Bone>HP_E_BONE</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_BONE</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -2040,7 +2040,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
-        <Health>350.0</Health> <!-- was 280 -->
+        <Health>350.0</Health>        <!-- was 280 -->
 
         <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
@@ -2214,7 +2214,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>RV_AssaultFrigate_HP00_E.alo</Model_To_Attach>
-        <Attachment_Bone>HP_E_BONE</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_BONE</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -2443,7 +2443,7 @@
         <Fire_Bone_B>FP_B-C_01</Fire_Bone_B>
         <Fire_Cone_Width>130.0</Fire_Cone_Width>
         <Fire_Cone_Height>130.0</Fire_Cone_Height>
-        <Fire_Projectile_Type>Proj_Ship_Proton_Torpedo_Light</Fire_Projectile_Type> <!-- Split off so
+        <Fire_Projectile_Type>Proj_Ship_Proton_Torpedo_Light</Fire_Projectile_Type>        <!-- Split off so
         it doesn't 5x cap ships -->
         <Fire_Min_Recharge_Seconds>18.0</Fire_Min_Recharge_Seconds>
         <Fire_Max_Recharge_Seconds>18.0</Fire_Max_Recharge_Seconds>
@@ -2467,7 +2467,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>EV_Acclamator_HP00_E.alo</Model_To_Attach>
-        <Attachment_Bone>HP_E_Bone</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_Bone</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -2484,9 +2484,9 @@
         <Collision_Mesh>SPAWN_00</Collision_Mesh>
         <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
         <Health>100.0</Health>
-        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>  <!--
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>        <!--
         STUBBED PLACEHOLDER -->
-        <Death_Explosion_SFXEvent>Unit_Hardpoint_Gravity_Well_Death</Death_Explosion_SFXEvent> <!--
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Gravity_Well_Death</Death_Explosion_SFXEvent>        <!--
         STUBBED PLACEHOLDER -->
     </HardPoint>
 
@@ -2642,9 +2642,9 @@
         <Fighter_Bay_Flyout_Distance>400.0</Fighter_Bay_Flyout_Distance>
         <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
         <Health>1000.0</Health>
-        <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>  <!-- STUBBED
+        <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>        <!-- STUBBED
         PLACEHOLDER -->
-        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent> <!-- STUBBED
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>        <!-- STUBBED
         PLACEHOLDER -->
 
         <Repair_Cost_Per_Frame>1.5</Repair_Cost_Per_Frame>
@@ -3480,9 +3480,9 @@
         <Fighter_Bay_Flyout_Distance>400.0</Fighter_Bay_Flyout_Distance>
         <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
         <Health>1000.0</Health>
-        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>  <!--
+        <Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>        <!--
         STUBBED PLACEHOLDER -->
-        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent> <!-- STUBBED
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>        <!-- STUBBED
         PLACEHOLDER -->
 
         <Repair_Cost_Per_Frame>1.5</Repair_Cost_Per_Frame>
@@ -4179,7 +4179,7 @@
 
         <Fire_Bone_A>MuzzleB_00</Fire_Bone_A>
         <Fire_Bone_B>MuzzleB_00</Fire_Bone_B>
-        <Fire_Cone_Width>30.0</Fire_Cone_Width> <!-- was 20 -->
+        <Fire_Cone_Width>30.0</Fire_Cone_Width>        <!-- was 20 -->
         <Fire_Cone_Height>30.0</Fire_Cone_Height>
         <Fire_Projectile_Type>Proj_Ship_Proton_Torpedo</Fire_Projectile_Type>
         <Fire_Min_Recharge_Seconds>8.0</Fire_Min_Recharge_Seconds>
@@ -4253,7 +4253,7 @@
         <Fire_When_In_Rocket_Attack_Mode>No</Fire_When_In_Rocket_Attack_Mode>
         <Fire_When_In_Normal_Attack_Mode>Yes</Fire_When_In_Normal_Attack_Mode>
 
-        <Fire_Category_Restrictions> </Fire_Category_Restrictions>
+        <Fire_Category_Restrictions></Fire_Category_Restrictions>
 
     </HardPoint>
 
@@ -4287,7 +4287,7 @@
         <Fire_When_In_Rocket_Attack_Mode>No</Fire_When_In_Rocket_Attack_Mode>
         <Fire_When_In_Normal_Attack_Mode>Yes</Fire_When_In_Normal_Attack_Mode>
 
-        <Fire_Category_Restrictions> </Fire_Category_Restrictions>
+        <Fire_Category_Restrictions></Fire_Category_Restrictions>
 
     </HardPoint>
 
@@ -4323,7 +4323,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach />
-        <Attachment_Bone>HP_E_Bone </Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_Bone </Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -4671,10 +4671,8 @@
         <Collision_Mesh>RV_HOMEONE</Collision_Mesh>
         <Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
         <Health>250.0</Health>
-        <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>  <!--
-        STUBBED PLACEHOLDER -->
-        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent> <!-- STUBBED
-        PLACEHOLDER -->
+        <Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles> 
+        <Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent> 
     </HardPoint>
 
 
@@ -5208,7 +5206,7 @@
         <Death_Explosion_SFXEvent>Unit_Hardpoint_Engines_Death</Death_Explosion_SFXEvent>
 
         <Model_To_Attach>EV_StarDestroyer_HP00_E.alo</Model_To_Attach>
-        <Attachment_Bone>HP_E_BONE</Attachment_Bone> <!-- This is an attachment bone for the HUD
+        <Attachment_Bone>HP_E_BONE</Attachment_Bone>        <!-- This is an attachment bone for the HUD
         reticle centering, even though no model is attached -->
         <Collision_Mesh>HP_E_COLL</Collision_Mesh>
         <Damage_Decal />
@@ -5854,7 +5852,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_LASERCANNON</Tooltip_Text>
-        <Health>50.0</Health><!--was
+        <Health>50.0</Health>        <!--was
         750-->
         <Repair_Cost_Per_Frame>1.0</Repair_Cost_Per_Frame>
         <Repair_Amount_Per_Frame>2.0</Repair_Amount_Per_Frame>
@@ -5898,7 +5896,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_LASERCANNON</Tooltip_Text>
-        <Health>50.0</Health><!--was
+        <Health>50.0</Health>        <!--was
         750-->
         <Repair_Cost_Per_Frame>1.0</Repair_Cost_Per_Frame>
         <Repair_Amount_Per_Frame>2.0</Repair_Amount_Per_Frame>
@@ -5942,7 +5940,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
-        <Health>50.0</Health><!--was
+        <Health>50.0</Health>        <!--was
         750-->
         <Repair_Cost_Per_Frame>1.0</Repair_Cost_Per_Frame>
         <Repair_Amount_Per_Frame>2.0</Repair_Amount_Per_Frame>
@@ -5986,7 +5984,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
-        <Health>50.0</Health><!--was
+        <Health>50.0</Health>        <!--was
         750-->
         <Repair_Cost_Per_Frame>1.0</Repair_Cost_Per_Frame>
         <Repair_Amount_Per_Frame>2.0</Repair_Amount_Per_Frame>
@@ -6030,7 +6028,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
-        <Health>50.0</Health><!--was
+        <Health>50.0</Health>        <!--was
         750-->
         <Repair_Cost_Per_Frame>1.0</Repair_Cost_Per_Frame>
         <Repair_Amount_Per_Frame>2.0</Repair_Amount_Per_Frame>
@@ -6074,7 +6072,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
-        <Health>50.0</Health><!--was
+        <Health>50.0</Health>        <!--was
         750-->
         <Repair_Cost_Per_Frame>1.0</Repair_Cost_Per_Frame>
         <Repair_Amount_Per_Frame>2.0</Repair_Amount_Per_Frame>
@@ -6118,7 +6116,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_CONCUSSIONMISSILE</Tooltip_Text>
-        <Health>50.0</Health><!--was
+        <Health>50.0</Health>        <!--was
         750-->
         <Repair_Cost_Per_Frame>1.0</Repair_Cost_Per_Frame>
         <Repair_Amount_Per_Frame>2.0</Repair_Amount_Per_Frame>
@@ -6153,7 +6151,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_WEAPON_CONCUSSIONMISSILE</Tooltip_Text>
-        <Health>50.0</Health><!--was
+        <Health>50.0</Health>        <!--was
         750-->
         <Repair_Cost_Per_Frame>1.0</Repair_Cost_Per_Frame>
         <Repair_Amount_Per_Frame>2.0</Repair_Amount_Per_Frame>
@@ -6188,7 +6186,7 @@
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
         <Tooltip_Text>TEXT_SHIELD_GENERATOR_HARDPOINT</Tooltip_Text>
-        <Health>200.0</Health><!--was
+        <Health>200.0</Health>        <!--was
         1600-->
         <Repair_Cost_Per_Frame>1.0</Repair_Cost_Per_Frame>
         <Repair_Amount_Per_Frame>2.0</Repair_Amount_Per_Frame>
@@ -6209,7 +6207,7 @@
         <Type> HARD_POINT_FIGHTER_BAY </Type>
         <Is_Targetable>Yes</Is_Targetable>
         <Is_Destroyable>Yes</Is_Destroyable>
-        <Health>200.0</Health><!--was
+        <Health>200.0</Health>        <!--was
         1800-->
 
         <Fighter_Bay_Flyout_Distance>400.0</Fighter_Bay_Flyout_Distance>
