@@ -4,7 +4,6 @@ Thumbs.db
 
 # IDE stuff
 .vscode/
-.idea/
 
 # Logs
 *.log
