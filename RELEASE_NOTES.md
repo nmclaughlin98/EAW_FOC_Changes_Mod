@@ -31,3 +31,19 @@ Notes
 ## v1.0.5 — 21-07-2026
 - GH Actions updates
 
+
+## v1.0.6 — 21/07/2026
+
+- Bump version to 1.0.6
+- Require VERSION bump: improved error message with branch and version details\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+- Require VERSION bump: improved error message with branch and version details\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+- Updating workflows
+- PR labeling: skip release-notes/* branches (conditional)\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+- Require VERSION bump: skip release-notes/* branches (conditional)\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+- PR labeling: skip release-notes/* branches\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+- Require VERSION bump: skip release-notes/* branches\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+- Update RELEASE_NOTES.md with generated entry handling\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+- PR labeling: skip release-notes/* branches\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+- Require VERSION bump: skip release-notes/* branches\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+- Release workflow: use commit-based notes, DD/MM/YYYY heading, open release-notes PR (no auto-push)\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
