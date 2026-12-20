@@ -2702,7 +2702,7 @@
 		<Tactical_Additional_Structure_Type>Power_Generator_E</Tactical_Additional_Structure_Type>
 		<Damage>300</Damage>
 		<Mass>1.0</Mass>
-		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>  Empire_Star_Base_2
 		<Political_Control>0</Political_Control>
 		<Build_Cost_Credits>4000</Build_Cost_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>

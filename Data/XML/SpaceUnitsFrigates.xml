@@ -158,9 +158,9 @@
                 <Recharge_Seconds>60</Recharge_Seconds>
                 <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 1.0f</Mod_Multiplier>
                 <Mod_Multiplier>SHIELD_REGEN_MULTIPLIER, 1.0f</Mod_Multiplier>
-                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 0.10f</Mod_Multiplier><!-- make it
+                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 0.10f</Mod_Multiplier>                <!-- make it
                 faster to recharge -->
-                <Mod_Multiplier>ENERGY_REGEN_INTERVAL_MULTIPLIER, 0.10f</Mod_Multiplier><!-- make it
+                <Mod_Multiplier>ENERGY_REGEN_INTERVAL_MULTIPLIER, 0.10f</Mod_Multiplier>                <!-- make it
                 faster to recharge -->
                 <Mod_Multiplier>ENERGY_REGEN_MULTIPLIER, 3.0f</Mod_Multiplier>
                 <Mod_Multiplier>SPEED_MULTIPLIER, 0.8f</Mod_Multiplier>
@@ -243,8 +243,8 @@
         <Damage>40</Damage>
         <Autoresolve_Health>3500</Autoresolve_Health>
         <Shield_Points>900</Shield_Points>
-        <Tactical_Health>3000</Tactical_Health><!-- was 2800 -->
-        <Shield_Refresh_Rate>63</Shield_Refresh_Rate><!-- was 50 -->
+        <Tactical_Health>3000</Tactical_Health>        <!-- was 2800 -->
+        <Shield_Refresh_Rate>63</Shield_Refresh_Rate>        <!-- was 50 -->
         <Energy_Capacity>3000</Energy_Capacity>
         <Energy_Refresh_Rate>500</Energy_Refresh_Rate>
 
@@ -369,9 +369,9 @@
                 <Recharge_Seconds>60</Recharge_Seconds>
                 <Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 1.0f</Mod_Multiplier>
                 <Mod_Multiplier>SHIELD_REGEN_MULTIPLIER, 1.0f</Mod_Multiplier>
-                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 0.10f</Mod_Multiplier><!-- make it
+                <Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 0.10f</Mod_Multiplier>                <!-- make it
                 faster to recharge -->
-                <Mod_Multiplier>ENERGY_REGEN_INTERVAL_MULTIPLIER, 0.10f</Mod_Multiplier><!-- make it
+                <Mod_Multiplier>ENERGY_REGEN_INTERVAL_MULTIPLIER, 0.10f</Mod_Multiplier>                <!-- make it
                 faster to recharge -->
                 <Mod_Multiplier>ENERGY_REGEN_MULTIPLIER, 3.0f</Mod_Multiplier>
                 <Mod_Multiplier>SPEED_MULTIPLIER, 0.8f</Mod_Multiplier>
@@ -451,7 +451,7 @@
         <Damage>40</Damage>
         <Autoresolve_Health>3400</Autoresolve_Health>
         <Shield_Points>800</Shield_Points>
-        <Tactical_Health>3400</Tactical_Health><!-- was 2600 -->
+        <Tactical_Health>3400</Tactical_Health>        <!-- was 2600 -->
         <Shield_Refresh_Rate>50</Shield_Refresh_Rate>
         <Energy_Capacity>3000</Energy_Capacity>
         <Energy_Refresh_Rate>500</Energy_Refresh_Rate>
@@ -618,10 +618,10 @@
         <Variant_Of_Existing_Type>Victory_Destroyer_No_Fighters</Variant_Of_Existing_Type>
         <Tech_Level>2</Tech_Level>
         <!-- Fighter complement -->
-        <Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
+        <Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
         <Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
         <Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
-        <Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+        <Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 3</Reserve_Spawned_Units_Tech_0>
         <Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Reserve_Spawned_Units_Tech_0>
         <SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL,
             HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT,
@@ -666,7 +666,7 @@
         <Autoresolve_Health>2400</Autoresolve_Health>
         <Shield_Points>600</Shield_Points>
         <Tactical_Health>2000</Tactical_Health>
-        <Shield_Refresh_Rate>62</Shield_Refresh_Rate><!-- was 50 -->
+        <Shield_Refresh_Rate>62</Shield_Refresh_Rate>        <!-- was 50 -->
         <Energy_Capacity>3000</Energy_Capacity>
         <Energy_Refresh_Rate>400</Energy_Refresh_Rate>
 
@@ -901,7 +901,7 @@
         <AI_Combat_Power>3000</AI_Combat_Power>
         <Build_Time_Seconds>50</Build_Time_Seconds>
         <Build_Tab_Space_Units>No</Build_Tab_Space_Units>
-        <Disallows_Hyperspace_Retreat> No </Disallows_Hyperspace_Retreat><!-- gravity_well ability
+        <Disallows_Hyperspace_Retreat> No </Disallows_Hyperspace_Retreat>        <!-- gravity_well ability
         will take care of this -->
         <Size_Value>120</Size_Value>
         <Behavior>DUMMY_STARSHIP, SELECTABLE, POWERED, SHIELDED</Behavior>
@@ -1057,7 +1057,7 @@
         <Encyclopedia_Vulnerable_To> Skipray_Blastboat Y-wing TIE_Bomber </Encyclopedia_Vulnerable_To>
         <Space_Model_Name>NV_pirate_frigate.alo</Space_Model_Name>
         <Icon_Name>i_button_Pirate_frigate.tga</Icon_Name>
-        <Tech_Level>6</Tech_Level><!-- Modded by Chris R. for MP -->
+        <Tech_Level>6</Tech_Level>        <!-- Modded by Chris R. for MP -->
 
         <Mass>0.999</Mass>
         <Scale_Factor>0.4</Scale_Factor>
@@ -1090,7 +1090,7 @@
         <Hyperspace_Speed>1.5</Hyperspace_Speed>
         <Maintenance_Cost>0.2</Maintenance_Cost>
 
-        <Affiliation>Pirates, Empire, Rebel</Affiliation><!-- Modded by Chris R. for MP -->
+        <Affiliation>Pirates, Empire, Rebel</Affiliation>        <!-- Modded by Chris R. for MP -->
         <Ship_Class>frigate</Ship_Class>
         <Formation_Priority>3</Formation_Priority>
         <Is_Escort>yes</Is_Escort>
@@ -1224,7 +1224,7 @@
 
     </SpaceUnit>
 
-    <SpaceUnit Name="Empire_Pirate_Frigate"><!-- Multiplayer Only -->
+    <SpaceUnit Name="Empire_Pirate_Frigate">        <!-- Multiplayer Only -->
         <Variant_Of_Existing_Type>Pirate_Frigate</Variant_Of_Existing_Type>
 
         <Affiliation>Empire</Affiliation>
@@ -1246,7 +1246,7 @@
 
     </SpaceUnit>
 
-    <SpaceUnit Name="Rebel_Pirate_Frigate"><!-- Multiplayer Only -->
+    <SpaceUnit Name="Rebel_Pirate_Frigate">        <!-- Multiplayer Only -->
         <Variant_Of_Existing_Type>Pirate_Frigate</Variant_Of_Existing_Type>
 
         <Affiliation>Rebel</Affiliation>
@@ -1273,7 +1273,7 @@
         <Encyclopedia_Vulnerable_To> Alliance_Assault_Frigate Y-wing TIE_Bomber </Encyclopedia_Vulnerable_To>
         <Space_Model_Name>NV_pirate_frigate.alo</Space_Model_Name>
         <Icon_Name>i_button_Pirate_frigate.tga</Icon_Name>
-        <Tech_Level>6</Tech_Level><!-- Modded by Chris R. for MP -->
+        <Tech_Level>6</Tech_Level>        <!-- Modded by Chris R. for MP -->
 
         <Ranking_In_Category>6</Ranking_In_Category>
         <Mass>0.999</Mass>
@@ -1282,7 +1282,7 @@
         <Autoresolve_Health>2600</Autoresolve_Health>
         <Shield_Points>400</Shield_Points>
         <Tactical_Health>600</Tactical_Health>
-        <Shield_Refresh_Rate>15</Shield_Refresh_Rate><!-- This is the key number to tune for the
+        <Shield_Refresh_Rate>15</Shield_Refresh_Rate>        <!-- This is the key number to tune for the
         mission -->
         <Energy_Capacity>3000</Energy_Capacity>
         <Energy_Refresh_Rate>500</Energy_Refresh_Rate>
@@ -1307,7 +1307,7 @@
         <Hyperspace_Speed>1.5</Hyperspace_Speed>
         <Maintenance_Cost>0.2</Maintenance_Cost>
 
-        <Affiliation>Pirates, Empire, Rebel</Affiliation><!-- Modded by Chris R. for MP -->
+        <Affiliation>Pirates, Empire, Rebel</Affiliation>        <!-- Modded by Chris R. for MP -->
         <Ship_Class>frigate</Ship_Class>
         <Formation_Priority>3</Formation_Priority>
         <Is_Escort>yes</Is_Escort>
@@ -1315,7 +1315,7 @@
         <Squadron_Capacity>10</Squadron_Capacity>
         <Transport_Capacity>8</Transport_Capacity>
         <Number_per_Squadron>1</Number_per_Squadron>
-        <AI_Combat_Power>100000</AI_Combat_Power><!-- The AI should be deterred from attacking this -->
+        <AI_Combat_Power>100000</AI_Combat_Power>        <!-- The AI should be deterred from attacking this -->
         <Size_Value>8</Size_Value>
 
         <Death_Clone>Damage_Normal, Pirate_Frigate_Death_Clone</Death_Clone>
@@ -1425,10 +1425,10 @@
         <Variant_Of_Existing_Type>Pirate_Frigate</Variant_Of_Existing_Type>
         <Max_Speed>8.0 </Max_Speed>
         <Scale_Factor>0.3</Scale_Factor>
-        <AI_Combat_Power>100000</AI_Combat_Power><!-- The AI should be deterred from attacking this -->
+        <AI_Combat_Power>100000</AI_Combat_Power>        <!-- The AI should be deterred from attacking this -->
         <Shield_Points>2000</Shield_Points>
         <Tactical_Health>2000</Tactical_Health>
-        <Shield_Refresh_Rate>30</Shield_Refresh_Rate><!-- This is the key number to tune for the
+        <Shield_Refresh_Rate>30</Shield_Refresh_Rate>        <!-- This is the key number to tune for the
         mission -->
 
     </SpaceUnit>

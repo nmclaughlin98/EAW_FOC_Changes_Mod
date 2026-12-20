@@ -1,0 +1,144 @@
+<?xml version="1.0" ?>
+
+<SFXEvents>
+
+	<SFXEvent Name="Unit_Attack_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>
+			Data\Audio\SFX\Raddus\focus_fire.wav
+		</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Attack_Lasers_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>
+			Data\Audio\SFX\Raddus\target_their_lasers.wav
+		</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Attack_Ion_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>
+			Data\Audio\SFX\Raddus\focus_fire_on_their_ion_cannons.wav
+		</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Attack_Shields_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>
+			Data\Audio\SFX\Raddus\take_down_those_shields.wav
+		</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Guard_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\i_say_we_fight.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Move_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>
+			Data\Audio\SFX\Raddus\complying_with_orders.wav
+			Data\Audio\SFX\Raddus\moving_into_position.wav
+		</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Fleet_Move_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\setting_course.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Select_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\this_is_admiral_raddus.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Complete_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\this_is_admiral_raddus.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Health_Low_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\were_taking_heavy_fire.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Health_Critical_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\our_shields_are_down.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Barrage_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\focus_fire.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Defend_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\power_to_shields.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Lost_Engines_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\weve_lost_our_engines.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Lost_Ion_Cannons_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\weve_lost_our_ion_cannons.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Lost_Turbo_Lasers_Raddus">
+		<Use_Preset>Preset_UR</Use_Preset>
+		<Samples>Data\Audio\SFX\Raddus\weve_lost_our_turbo_lasers.wav</Samples>
+		<Localize>Yes</Localize>
+		<Play_Sequentially>Yes</Play_Sequentially>
+		<Overlap_Test>Unit_Raddus</Overlap_Test>
+	</SFXEvent>
+
+</SFXEvents>

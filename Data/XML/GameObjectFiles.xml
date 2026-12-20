@@ -185,5 +185,7 @@
     <File>MOD_Units_Hero_Empire_Yularen.xml</File>
     <File>MOD_Units_Hero_Rebel_Yoda.xml</File>
     <File>MOD_Units_Hero_Rebel_LukeSkywalker.xml</File>
+    <File>MOD_UNITS_HERO_REBEL_RADDUS.XML</File>
+    <File>MOD_UNITS_SPACE_REBEL_MC75.XML</File>
 
 </Game_Object_Files>

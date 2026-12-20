@@ -3,7 +3,7 @@
 
 	<!-- The Accuser Star Destroyer is used by Captain Firmus Piett (Empire Major Hero) during space battles -->
 	<UniqueUnit Name="Accuser_Star_Destroyer">
-		<Variant_Of_Existing_Type>Generic_Star_Destroyer</Variant_Of_Existing_Type>
+		<Variant_Of_Existing_Type>Generic_Special_Star_Destroyer</Variant_Of_Existing_Type>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Interceptor4_Frigate </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat</Encyclopedia_Vulnerable_To>
 		<Icon_Name>i_button_captain_firmus_piett.tga</Icon_Name>
@@ -75,7 +75,8 @@
 			<Unit_Ability>
 				<Type>ENERGY_WEAPON</Type>
 				<Mod_Multiplier>SPEED_MULTIPLIER, 0.8f</Mod_Multiplier>
-				<GUI_Activated_Ability_Name> Piet_Energy_Weapon_Attack_Ability </GUI_Activated_Ability_Name>				<!-- GUI Command Bar support -->
+				<GUI_Activated_Ability_Name> Piet_Energy_Weapon_Attack_Ability </GUI_Activated_Ability_Name>
+				<!-- GUI Command Bar support -->
 				<Recharge_Seconds>120</Recharge_Seconds>
 				<Expiration_Seconds>5</Expiration_Seconds>
 				<SFXEvent_Target_Ability> Unit_Energy_Blast_Piett </SFXEvent_Target_Ability>
@@ -401,7 +402,7 @@
 
 	<!-- Home One is used by Admiral Ackbar (Rebel Major Hero) during space battles - released during story arc -->
 	<UniqueUnit Name="Home_One">
-		<Text_ID>TEXT_UNIT_HOME_ONE</Text_ID>
+		<Text_ID>TEXT_HERO_ACKBAR</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_HOME_ONE_01 </Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FLEET_COMMANDER </Encyclopedia_Unit_Class>
 		<Encyclopedia_Good_Against> Acclamator_Assault_Ship Tartan_Patrol_Cruiser Interceptor4_Frigate </Encyclopedia_Good_Against>

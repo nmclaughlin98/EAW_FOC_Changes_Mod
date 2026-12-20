@@ -181,7 +181,7 @@
 
         <Prevents_Story_Campaign_Autoresolve>yes</Prevents_Story_Campaign_Autoresolve>
         <Tech_Level>99</Tech_Level>
-        <Ranking_In_Category>3</Ranking_In_Category>
+        <Ranking_In_Category>4</Ranking_In_Category>
         <AI_Combat_Power>4000</AI_Combat_Power>
         <Score_Cost_Credits> 50000 </Score_Cost_Credits>
         <Build_Cost_Credits>0</Build_Cost_Credits>
@@ -255,11 +255,27 @@
                 <Expiration_Seconds>5</Expiration_Seconds>
                 <SFXEvent_Target_Ability/>
                 <SFXEvent_Special_Ability_Loop>Unit_Venator_SPHA_Fire</SFXEvent_Special_Ability_Loop>
-                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_FIRE_SPHA_BEAM_NAME</Alternate_Name_Text>
-                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_FIRE_SPHA_BEAM_DESCRIPTION</Alternate_Description_Text>
+                <Alternate_Name_Text>TEXT_TOOLTIP_ABILITY_ENERGY_WEAPON_NAME_SPHAT</Alternate_Name_Text>
+                <Alternate_Description_Text>TEXT_TOOLTIP_ABILITY_ENERGY_WEAPON_DESCRIPTION_SPHAT</Alternate_Description_Text>
                 <Alternate_Icon_Name>I_SA_FIRE_SPHA_BEAM.tga</Alternate_Icon_Name>
                 <Supports_Autofire>True</Supports_Autofire>
             </Unit_Ability>
+
+<!--            <Unit_Ability>-->
+<!--                <Type>ENERGY_WEAPON</Type>-->
+<!--                <Mod_Multiplier>SPEED_MULTIPLIER, 0.8f</Mod_Multiplier>-->
+<!--                <GUI_Activated_Ability_Name>Yularen_SPHA_T_Beam_Ability</GUI_Activated_Ability_Name>-->
+
+<!--                &lt;!&ndash; ADD THESE TWO OVERRIDE TAGS HERE &ndash;&gt;-->
+<!--                <Text_ID>TEXT_ABILITY_SPHA_T_BEAM_NAME</Text_ID>-->
+<!--                <Alternate_Description_Text_ID>TEXT_ABILITY_SPHA_T_BEAM_DESCRIPTION</Alternate_Description_Text_ID>-->
+
+<!--                <Recharge_Seconds>120</Recharge_Seconds>-->
+<!--                <Expiration_Seconds>5</Expiration_Seconds>-->
+<!--                <SFXEvent_Target_Ability>Unit_Energy_Blast_Piett</SFXEvent_Target_Ability>-->
+<!--                <SFXEvent_Special_Ability_Loop>Unit_Star_Destroyer_Energy_Blast</SFXEvent_Special_Ability_Loop>-->
+<!--                <Supports_Autofire>True</Supports_Autofire>-->
+<!--            </Unit_Ability>-->
 
         </Unit_Abilities_Data>
 

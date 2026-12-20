@@ -141,4 +141,12 @@
 		<Prereq>Empire_Enters_Tech_05</Prereq>
 	</Event>
 
+	<Event Name="Spawn_Vader">
+		<Event_Type>STORY_TRIGGER</Event_Type>
+		<Reward_Type>UNIQUE_UNIT</Reward_Type>
+		<Reward_Param1>Darth_Team_Executor</Reward_Param1>
+		<Reward_Param2>Coruscant</Reward_Param2>
+		<Prereq>Empire_Enters_Tech_05</Prereq>
+	</Event>
+
 </Story>
